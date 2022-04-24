@@ -29,3 +29,5 @@
 `KV{go.md, go.md<0.43333333333333335,[voterName = readme.md, Page rank = 1.0 ContributorVotes = 3]>}`
 `KV{python.md, python.md<0.43333333333333335,[voterName = readme.md, Page rank = 1.0 ContributorVotes = 3]>}`
 ### Issues 
+## Page Rank is not updating after multiple iterations of job2
+Once the job2 is completed, the page rank values are not changing for the second iteration
