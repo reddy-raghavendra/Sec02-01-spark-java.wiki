@@ -1,8 +1,8 @@
-### Contributions
+## Contributions
 * Created a repository for the group to work with.
 * Created a page rank project with java, which reads the pages from the web04 directory.
 
-### Work
+## Work
 * Created a PageRank file name which reads the links on each page and finds the rank of the pages.
 * There are two jobs created, the first job maps the pages to outgoing links with initial rank, sample data is as follows
 
@@ -28,6 +28,6 @@
 `KV{java.md, java.md<0.43333333333333335,[voterName = readme.md, Page rank = 1.0 ContributorVotes = 3]>}`
 `KV{go.md, go.md<0.43333333333333335,[voterName = readme.md, Page rank = 1.0 ContributorVotes = 3]>}`
 `KV{python.md, python.md<0.43333333333333335,[voterName = readme.md, Page rank = 1.0 ContributorVotes = 3]>}`
-### Issues 
-## Page Rank is not updating after multiple iterations of job2
+## Issues 
+### Page Rank is not updating after multiple iterations of job2
 Once the job2 is completed, the page rank values are not changing for the second iteration
