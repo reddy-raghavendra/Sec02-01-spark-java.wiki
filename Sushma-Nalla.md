@@ -10,3 +10,5 @@ Created a function called Job1Finalizer and two classes called RankedPage and Vo
 
 Working on Job2Mapper method.
 
+Completed both Job 1 and Job 2
+
